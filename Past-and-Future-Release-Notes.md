@@ -2,7 +2,7 @@ Welcome to the AVRTime (and AVRTimer) wiki!
 
 ## Version 0.26
  - First official version
- - Added AVRTime class with a bunch of functions to use (check readme for the list of functions)
+ - Added AVRTime class with a bunch of functions to use (check readme or the AVRTime class page for the list of functions)
 
 ## [Upcoming] Version 1.0
 - Adds timer functionality

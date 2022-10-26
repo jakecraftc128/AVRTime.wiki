@@ -1,6 +1,8 @@
 Welcome to the AVRTime wiki!
 
 
+## Past and future versions:
+
 Version 0.26
  - First official version
  - Added AVRTime class with a bunch of functions to use (check readme for the list of functions)
